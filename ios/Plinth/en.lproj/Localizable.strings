@@ -1,0 +1,15 @@
+"common.ok" = "OK";
+"editor.editFailed" = "The change could not be applied.";
+"editor.find" = "Find in Document";
+"editor.history" = "Edit History";
+"editor.mode" = "Editor Mode";
+"editor.preview" = "Preview";
+"editor.redo" = "Redo";
+"editor.source" = "Source";
+"editor.source.accessibility" = "Markdown Source";
+"editor.split" = "Split";
+"editor.startFailed" = "The document editor could not be opened.";
+"editor.undo" = "Undo";
+"preview.empty" = "No Markdown to preview.";
+"preview.failed" = "The preview could not be displayed.";
+"preview.loading" = "Loading Preview";

@@ -1,0 +1,297 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		750CF8802DB00A0000000030 /* PlinthApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 750CF8802DB00A0000000020 /* PlinthApp.swift */; };
+		750CF8802DB00A0000000031 /* MarkdownDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 750CF8802DB00A0000000021 /* MarkdownDocument.swift */; };
+		750CF8802DB00A0000000032 /* RustDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 750CF8802DB00A0000000022 /* RustDocument.swift */; };
+		750CF8802DB00A0000000033 /* EditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 750CF8802DB00A0000000023 /* EditorView.swift */; };
+		750CF8802DB00A0000000034 /* SourceEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 750CF8802DB00A0000000024 /* SourceEditor.swift */; };
+		750CF8802DB00A0000000035 /* MarkdownPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 750CF8802DB00A0000000025 /* MarkdownPreview.swift */; };
+		750CF8802DB00A0000000036 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 750CF8802DB00A0000000026 /* Localizable.strings */; };
+		750CF8802DB00A0000000037 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 750CF8802DB00A000000002B /* LICENSE */; };
+		750CF8802DB00A0000000038 /* NOTICE in Resources */ = {isa = PBXBuildFile; fileRef = 750CF8802DB00A000000002C /* NOTICE */; };
+		750CF8802DB00A0000000039 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 750CF8802DB00A0000000015 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		750CF8802DB00A0000000010 /* Plinth.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Plinth.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		750CF8802DB00A0000000015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		750CF8802DB00A0000000020 /* PlinthApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlinthApp.swift; sourceTree = "<group>"; };
+		750CF8802DB00A0000000021 /* MarkdownDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownDocument.swift; sourceTree = "<group>"; };
+		750CF8802DB00A0000000022 /* RustDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RustDocument.swift; sourceTree = "<group>"; };
+		750CF8802DB00A0000000023 /* EditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorView.swift; sourceTree = "<group>"; };
+		750CF8802DB00A0000000024 /* SourceEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceEditor.swift; sourceTree = "<group>"; };
+		750CF8802DB00A0000000025 /* MarkdownPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownPreview.swift; sourceTree = "<group>"; };
+		750CF8802DB00A0000000027 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		750CF8802DB00A0000000028 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		750CF8802DB00A0000000029 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		750CF8802DB00A000000002A /* Plinth-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Plinth-Bridging-Header.h"; sourceTree = "<group>"; };
+		750CF8802DB00A000000002B /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
+		750CF8802DB00A000000002C /* NOTICE */ = {isa = PBXFileReference; lastKnownFileType = text; name = NOTICE; path = ../NOTICE; sourceTree = "<group>"; };
+		750CF8802DB00A000000002D /* Plinth.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Plinth.xcconfig; sourceTree = "<group>"; };
+		750CF8802DB00A000000002E /* build-rust-framework.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "build-rust-framework.sh"; sourceTree = "<group>"; };
+		750CF8802DB00A000000002F /* embed-rust-framework.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "embed-rust-framework.sh"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		750CF8802DB00A0000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		750CF8802DB00A0000000011 = {
+			isa = PBXGroup;
+			children = (
+				750CF8802DB00A0000000012 /* Plinth */,
+				750CF8802DB00A0000000014 /* scripts */,
+				750CF8802DB00A000000002B /* LICENSE */,
+				750CF8802DB00A000000002C /* NOTICE */,
+				750CF8802DB00A0000000013 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		750CF8802DB00A0000000012 /* Plinth */ = {
+			isa = PBXGroup;
+			children = (
+				750CF8802DB00A0000000020 /* PlinthApp.swift */,
+				750CF8802DB00A0000000021 /* MarkdownDocument.swift */,
+				750CF8802DB00A0000000022 /* RustDocument.swift */,
+				750CF8802DB00A0000000023 /* EditorView.swift */,
+				750CF8802DB00A0000000024 /* SourceEditor.swift */,
+				750CF8802DB00A0000000025 /* MarkdownPreview.swift */,
+				750CF8802DB00A0000000026 /* Localizable.strings */,
+				750CF8802DB00A0000000015 /* Assets.xcassets */,
+				750CF8802DB00A0000000029 /* Info.plist */,
+				750CF8802DB00A000000002A /* Plinth-Bridging-Header.h */,
+				750CF8802DB00A000000002D /* Plinth.xcconfig */,
+			);
+			path = Plinth;
+			sourceTree = "<group>";
+		};
+		750CF8802DB00A0000000013 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				750CF8802DB00A0000000010 /* Plinth.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		750CF8802DB00A0000000014 /* scripts */ = {
+			isa = PBXGroup;
+			children = (
+				750CF8802DB00A000000002E /* build-rust-framework.sh */,
+				750CF8802DB00A000000002F /* embed-rust-framework.sh */,
+			);
+			path = scripts;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		750CF8802DB00A0000000001 /* Plinth */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 750CF8802DB00A0000000041 /* Build configuration list for PBXNativeTarget "Plinth" */;
+			buildPhases = (
+				750CF8802DB00A0000000005 /* Build Rust Framework */,
+				750CF8802DB00A0000000006 /* Sources */,
+				750CF8802DB00A0000000007 /* Frameworks */,
+				750CF8802DB00A0000000008 /* Resources */,
+				750CF8802DB00A0000000009 /* Embed Rust Framework */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Plinth;
+			productName = Plinth;
+			productReference = 750CF8802DB00A0000000010 /* Plinth.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		750CF8802DB00A0000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					750CF8802DB00A0000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 750CF8802DB00A0000000040 /* Build configuration list for PBXProject "Plinth" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+			);
+			mainGroup = 750CF8802DB00A0000000011;
+			productRefGroup = 750CF8802DB00A0000000013 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				750CF8802DB00A0000000001 /* Plinth */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		750CF8802DB00A0000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				750CF8802DB00A0000000036 /* Localizable.strings in Resources */,
+				750CF8802DB00A0000000037 /* LICENSE in Resources */,
+				750CF8802DB00A0000000038 /* NOTICE in Resources */,
+				750CF8802DB00A0000000039 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		750CF8802DB00A0000000005 /* Build Rust Framework */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/scripts/build-rust-framework.sh",
+				"$(SRCROOT)/Plinth/Info.plist",
+				"$(SRCROOT)/../VERSION",
+			);
+			name = "Build Rust Framework";
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/PlinthCore.framework/PlinthCore",
+				"$(DERIVED_FILE_DIR)/PlinthCore.framework/Info.plist",
+				"$(DERIVED_FILE_DIR)/Plinth-Info.plist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "exec \"$SRCROOT/scripts/build-rust-framework.sh\"\n";
+		};
+		750CF8802DB00A0000000009 /* Embed Rust Framework */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/scripts/embed-rust-framework.sh",
+				"$(DERIVED_FILE_DIR)/PlinthCore.framework/PlinthCore",
+				"$(DERIVED_FILE_DIR)/PlinthCore.framework/Info.plist",
+			);
+			name = "Embed Rust Framework";
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(FRAMEWORKS_FOLDER_PATH)/PlinthCore.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "exec \"$SRCROOT/scripts/embed-rust-framework.sh\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		750CF8802DB00A0000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				750CF8802DB00A0000000030 /* PlinthApp.swift in Sources */,
+				750CF8802DB00A0000000031 /* MarkdownDocument.swift in Sources */,
+				750CF8802DB00A0000000032 /* RustDocument.swift in Sources */,
+				750CF8802DB00A0000000033 /* EditorView.swift in Sources */,
+				750CF8802DB00A0000000034 /* SourceEditor.swift in Sources */,
+				750CF8802DB00A0000000035 /* MarkdownPreview.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		750CF8802DB00A0000000026 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				750CF8802DB00A0000000027 /* en */,
+				750CF8802DB00A0000000028 /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		750CF8802DB00A0000000042 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		750CF8802DB00A0000000043 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+			name = Release;
+		};
+		750CF8802DB00A0000000044 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 750CF8802DB00A000000002D /* Plinth.xcconfig */;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 9X28335F6C;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		750CF8802DB00A0000000045 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 750CF8802DB00A000000002D /* Plinth.xcconfig */;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 9X28335F6C;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		750CF8802DB00A0000000040 /* Build configuration list for PBXProject "Plinth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				750CF8802DB00A0000000042 /* Debug */,
+				750CF8802DB00A0000000043 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		750CF8802DB00A0000000041 /* Build configuration list for PBXNativeTarget "Plinth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				750CF8802DB00A0000000044 /* Debug */,
+				750CF8802DB00A0000000045 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 750CF8802DB00A0000000002 /* Project object */;
+}

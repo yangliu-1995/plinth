@@ -2465,6 +2465,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "plinth-ios-core"
+version = "0.0.0"
+dependencies = [
+ "plinth-core",
+ "plinth-markdown",
+ "ropey",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "plinth-markdown"
 version = "0.0.0"
 dependencies = [

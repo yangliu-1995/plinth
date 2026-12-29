@@ -1,0 +1,15 @@
+"common.ok" = "好";
+"editor.editFailed" = "无法应用这项更改。";
+"editor.find" = "在文档中查找";
+"editor.history" = "编辑历史";
+"editor.mode" = "编辑器模式";
+"editor.preview" = "预览";
+"editor.redo" = "重做";
+"editor.source" = "源码";
+"editor.source.accessibility" = "Markdown 源码";
+"editor.split" = "分栏";
+"editor.startFailed" = "无法打开文档编辑器。";
+"editor.undo" = "撤销";
+"preview.empty" = "没有可预览的 Markdown 内容。";
+"preview.failed" = "无法显示预览。";
+"preview.loading" = "正在加载预览";

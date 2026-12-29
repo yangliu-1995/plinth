@@ -29,6 +29,18 @@ On macOS, run `cargo xtask macos-icon target/brand/Plinth.icns` to inspect the D
 
 macOS 可用 `cargo xtask macos-icon target/brand/Plinth.icns` 检查程序坞图标。保留 1024 像素画布和居中的 920 像素底板。
 
+## iOS icon · iOS 图标
+
+After changing the app icon artwork, render the iOS asset from the same SVG with `rsvg-convert` (from librsvg). The solid paper background makes the 1024 px PNG opaque. Xcode generates the other icon sizes during the build.
+
+修改应用图标后，用 librsvg 提供的 `rsvg-convert` 从同一份 SVG 重新生成 iOS 资源。纯色纸面底色确保 1024 像素的 PNG 不含透明通道，其他尺寸由 Xcode 在构建时生成。
+
+```sh
+rsvg-convert --width 1024 --height 1024 --background-color '#FFFDF9' \
+  --output ios/Plinth/Assets.xcassets/AppIcon.appiconset/Plinth.png \
+  crates/plinth-app/assets/icon.svg
+```
+
 ## Website · 官网
 
 The separate `plinth-site` repository owns its copies of `public/plinth.svg`, `public/mark.svg`, `public/icon.svg` and `src/app/icon.svg`. The browser editor embeds the app icon at build time.

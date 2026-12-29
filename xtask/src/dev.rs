@@ -31,6 +31,7 @@ struct Member {
 /// `plinth-editor` 不依赖窗口与渲染，离屏主题预览由 `xtask` 调用渲染与排版层。
 const LAYERS: &[(&str, &[&str])] = &[
     ("plinth", &["plinth-app"]),
+    ("plinth-ios-core", &["plinth-core", "plinth-markdown"]),
     (
         "plinth-quicklook",
         &[
